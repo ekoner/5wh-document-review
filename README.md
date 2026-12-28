@@ -90,3 +90,7 @@ Keep reviewed documents and their tables out of this repository if they contain 
 ## Licence
 
 Released under the [MIT Licence](LICENSE).
+
+## Acknowledgements
+
+Written by Edafe Onerhime with help from Claude.
